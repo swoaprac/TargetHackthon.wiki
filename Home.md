@@ -1,21 +1,3 @@
-Welcome to the TargetHackthon wiki!
+Welcome to MyBullseye, a product designed for a more user-friendly experience on Target.com made at the Target Women in Technnology Symposium, May 2017.
 
-
-Build specific profile for you and your family members
-	-input your sizes/measurements
-	-preferred brands/styles
-		-pick top 3 from 20(?) to start, as you shop more your choices
- become more personalized, or skip this option
-- ”I prefer traditionally feminine clothing”, ”I prefer traditionally masculine clothing”or “no preference” 
-- put in optional price range?
-
-- Additional personalization 
--do you have a pet? (user can select dog, cat, fish, bird, or other and type in)
--hobbies? (sports, arts, books, music, other)
--food preferences? (vegan, vegetarian, pick your favorite snacks,)
--home style? (modern, rustic, country)
-
-	-bullseye dog as family members (can customize dog accessories)
-	(big dog=adult, little dog=baby, background color?)
-- If you select your whole family, food or furniture comes up
-
+With MyBullseye, a guest can add a personalized Bullseye that will help the guest shop smarter. The guest can enter in their stats (measurements, gender, age, ect) to create a custom Bullseye. Their Bullseye will suggest recommendations for the guest, which can help the guest find clothes that match their style, faster. This premise then extends to allow a user to add other members of their family to achieve a more customizable shopping experience.
